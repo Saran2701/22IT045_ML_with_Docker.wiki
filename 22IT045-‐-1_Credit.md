@@ -46,6 +46,14 @@ Git logs:
  
 ![{7E6FB979-2E4A-4CE8-A7F4-66AC688D1520}](https://github.com/user-attachments/assets/a6aab047-a3e3-42b1-a4c7-b6c917a3df7d)
 
+Adding the branch. 
+
+![{26DF679E-CF54-40A8-947E-2E0269ED0430}](https://github.com/user-attachments/assets/cc38ff30-ab83-4f47-ae83-79821ef9105d)
+
+Pushing the code.
+
+![{75B5D4C8-89D5-409D-8136-5FEFEB55AB78}](https://github.com/user-attachments/assets/63f758b2-86f4-4c31-9c48-4ed1d691ca0c)
+
 
 
 
