@@ -13,5 +13,13 @@ Centralized version control system:
 Distributed version control system:
    * it has local repo and remote repo. 
 
+
+**Git Commands:**
+  Git add - to stage  (git add <file_name>)
+  Git commit - locally commit (git commit -m "My message")
+  Git push - pushed to gitHub. (git push )
+
+
+
    
   
