@@ -44,6 +44,13 @@ Advantages:
 ![{43182507-2970-4BFC-905B-11F20DD179F2}](https://github.com/user-attachments/assets/34bd9cb6-97df-459d-a7f3-d1b9a7d28474)
 
 
+Docker pull nginx
+
+   
+![{598FF118-4189-46B2-865F-83742D465264}](https://github.com/user-attachments/assets/dffbc40b-214a-4cf3-8e00-327f01424eaf)
+
+
+
    
    
 
