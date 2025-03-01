@@ -33,10 +33,10 @@ Advantages:
 ![{941A5A1D-B9EB-4888-B2C1-8D30A05C18C9}](https://github.com/user-attachments/assets/d1d7aaeb-d373-4338-869b-68444f715081)
 
 
-
-
-
-
+**Docker image**
+    
+    
+   ![{559B3261-E4E0-410D-908E-9CFFE2637838}](https://github.com/user-attachments/assets/eda79409-b5ca-4ece-8c3f-2c893e7689b2)
 
    
    
