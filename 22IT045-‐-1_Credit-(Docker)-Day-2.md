@@ -85,6 +85,12 @@ Pulled the docker/getting-started
 made the downloaded image to execute (Run the image).
 ![{66FCFF49-285D-4287-A384-3A8DB427EA32}](https://github.com/user-attachments/assets/bbd55b3b-e852-4b39-9d79-9aeda46af0a5)
 
+Docker run -d docker/getting-started. 
+command : docker ps (To check the container is running or not) 
+
+![{86F4DC6F-A18A-4690-B30A-90A59104BD0B}](https://github.com/user-attachments/assets/c9e338bf-0e3b-4ff0-bd92-05f8584f6e14)
+
+
 
 
 
