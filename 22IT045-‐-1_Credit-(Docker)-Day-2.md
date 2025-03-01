@@ -79,17 +79,12 @@ command : docker rm container_id.
 ![{8EF0D988-E060-4CA5-9F69-91602D8BD7D5}](https://github.com/user-attachments/assets/b4d53a6d-6af8-47fd-87fd-18189ad784a4)
 
 
+Pulled the docker/getting-started
+![{891F9C61-8E68-4D5E-A235-FE2E944ACDC3}](https://github.com/user-attachments/assets/db9137c0-e82f-49b2-afb6-04982be4a5ce)
+
+made the downloaded image to execute (Run the image).
+![{66FCFF49-285D-4287-A384-3A8DB427EA32}](https://github.com/user-attachments/assets/bbd55b3b-e852-4b39-9d79-9aeda46af0a5)
 
 
 
-
-
-
-
-   
-   
-
-
-
- 
 
