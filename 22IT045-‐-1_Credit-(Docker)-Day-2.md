@@ -60,6 +60,7 @@ Docker rmi image_name: (TO delete a image)
 ![{FB98E66A-69E2-4FE3-A04D-3AFD9A514D33}](https://github.com/user-attachments/assets/da8cb9ae-ac61-47ca-8bb4-aff2ebbf4fd8)
 
 Docker run image_name 
+![{96CC0175-4834-4F9C-AEDF-C650F81A342F}](https://github.com/user-attachments/assets/0909363f-6bba-406b-baf2-a0a9ce488864)
 
 
 
