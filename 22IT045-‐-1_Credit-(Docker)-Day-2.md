@@ -90,6 +90,19 @@ command : docker ps (To check the container is running or not)
 
 ![{86F4DC6F-A18A-4690-B30A-90A59104BD0B}](https://github.com/user-attachments/assets/c9e338bf-0e3b-4ff0-bd92-05f8584f6e14)
 
+Ran the docker container in port 45:
+command : docker run -d -p 45:80 docker/getting-started 
+
+To change the port :-p host_port : cotnainer_port 
+
+![{DB76E9A0-D2B7-40FF-AC49-7535494062A4}](https://github.com/user-attachments/assets/3bf169d5-c26c-4a08-84a7-8be67234b2fb)
+
+Got the output in port 45:80
+![{EC96E379-30AD-436D-A1D1-70E4151113A5}](https://github.com/user-attachments/assets/5fd98ce3-1d2c-4580-9370-ece9ba985663)
+
+
+
+
 
 
 
