@@ -38,6 +38,12 @@ Advantages:
     
    ![{559B3261-E4E0-410D-908E-9CFFE2637838}](https://github.com/user-attachments/assets/eda79409-b5ca-4ece-8c3f-2c893e7689b2)
 
+
+**Docker pull nginx** (Error while downloading)
+     
+![{43182507-2970-4BFC-905B-11F20DD179F2}](https://github.com/user-attachments/assets/34bd9cb6-97df-459d-a7f3-d1b9a7d28474)
+
+
    
    
 
