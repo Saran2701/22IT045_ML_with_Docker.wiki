@@ -56,7 +56,11 @@ Docker pull hello-world.
 
 
 Docker rmi image_name: (TO delete a image)
-![Uploading {9D677C6B-263B-4627-8651-E04054463AA7}.png…]()
+
+![{FB98E66A-69E2-4FE3-A04D-3AFD9A514D33}](https://github.com/user-attachments/assets/da8cb9ae-ac61-47ca-8bb4-aff2ebbf4fd8)
+
+
+
 
 
 
