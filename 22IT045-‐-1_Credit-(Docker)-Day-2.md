@@ -50,6 +50,12 @@ Docker pull nginx
 ![{598FF118-4189-46B2-865F-83742D465264}](https://github.com/user-attachments/assets/dffbc40b-214a-4cf3-8e00-327f01424eaf)
 
 
+Docker pull hello-world.
+   
+![{93FFE686-4118-4657-8393-B879BE7E8C7E}](https://github.com/user-attachments/assets/e83249be-2d19-40b9-90b5-4bbdc021c7ac)
+
+
+
 
    
    
