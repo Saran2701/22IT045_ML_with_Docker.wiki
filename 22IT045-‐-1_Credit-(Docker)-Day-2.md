@@ -24,6 +24,9 @@ Advantages:
    -> Isolation
 
 
+**Sign in to Docker Desktop.**
+
+   ![{F1D8C47D-0BD3-4CB8-BE4D-224F7C4E08E3}](https://github.com/user-attachments/assets/b1f0b48b-31fd-467e-8694-f51dd19b91e4)
 
 
 
