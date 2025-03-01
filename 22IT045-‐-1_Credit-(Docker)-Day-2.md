@@ -73,6 +73,13 @@ Command : docker container ls (or) docker ps
 ![{49433EA3-8531-4C72-9ED6-65A6DEC67293}](https://github.com/user-attachments/assets/8b77ba90-59d1-4523-b6c6-215c0b782a46)
 
 
+To delete the container. 
+command : docker rm container_id.
+
+![{8EF0D988-E060-4CA5-9F69-91602D8BD7D5}](https://github.com/user-attachments/assets/b4d53a6d-6af8-47fd-87fd-18189ad784a4)
+
+
+
 
 
 
