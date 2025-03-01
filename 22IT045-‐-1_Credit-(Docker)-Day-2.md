@@ -29,8 +29,9 @@ Advantages:
    ![{F1D8C47D-0BD3-4CB8-BE4D-224F7C4E08E3}](https://github.com/user-attachments/assets/b1f0b48b-31fd-467e-8694-f51dd19b91e4)
 
 **Docker version**
+   
+![{941A5A1D-B9EB-4888-B2C1-8D30A05C18C9}](https://github.com/user-attachments/assets/d1d7aaeb-d373-4338-869b-68444f715081)
 
-    ![{375A06D0-B4AA-4C40-AFB8-166E3B28C0F7}](https://github.com/user-attachments/assets/735df7f6-9174-4ca5-bd6d-3029f2f8a324)
 
 
 
