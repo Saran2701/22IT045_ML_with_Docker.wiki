@@ -100,10 +100,8 @@ To change the port :-p host_port : cotnainer_port
 Got the output in port 45:80
 ![{EC96E379-30AD-436D-A1D1-70E4151113A5}](https://github.com/user-attachments/assets/5fd98ce3-1d2c-4580-9370-ece9ba985663)
 
+Docker login :
 
-
-
-
-
+![{18FA11F0-2731-4695-B83A-02023DE7ED39}](https://github.com/user-attachments/assets/57441585-eff5-4646-ab7c-c973eb8f9fe9)
 
 
