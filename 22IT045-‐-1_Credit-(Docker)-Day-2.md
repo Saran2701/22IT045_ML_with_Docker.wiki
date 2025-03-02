@@ -112,6 +112,8 @@ Created the file. A simple backend with flask.
 The output is viewed in browser.
 
 ![{E71F4A2B-18AC-4BBD-8BE2-C079CA809ED7}](https://github.com/user-attachments/assets/d88a1c0c-2be9-4dd5-aaa6-7605f7d4af2b)
+![{F32967AF-BBFF-4FA5-8B97-A464B82F5E30}](https://github.com/user-attachments/assets/aefca73f-ea78-41b1-bf59-b9ec004e0f30)
+
 
 
 
