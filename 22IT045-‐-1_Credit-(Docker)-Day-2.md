@@ -109,4 +109,10 @@ Created the file. A simple backend with flask.
 ![{E97C2E7E-B831-46B6-BC1F-49514A03AC69}](https://github.com/user-attachments/assets/392f0f8c-9cfb-4d31-8096-5c865a1341e4)
 
 
+The output is viewed in browser.
+
+![{E71F4A2B-18AC-4BBD-8BE2-C079CA809ED7}](https://github.com/user-attachments/assets/d88a1c0c-2be9-4dd5-aaa6-7605f7d4af2b)
+
+
+
 
